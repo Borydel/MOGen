@@ -1,0 +1,1782 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl">
+    <Prefix name="" IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="skos" IRI="http://www.w3.org/2004/02/skos/core#"/>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal></Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="#Allele"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Arhaeal_Genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cell"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cell_cycle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cell_cycle_regulation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cell_division"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cell_growth"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cell_organelle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cell_wall"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cellular_signaling"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Chromosomal_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Chromosomal_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Chromosomal_protein"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Chromosome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Chromosome__end_position"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Chromosome__start_position"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Chromosome_name"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Circular_intronic_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Coding_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Coding_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Control_gene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Cytoplasm"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_Codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_Purine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_helicase"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_nitrogen_base"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_nucleotide"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_polymerase"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_pyrimidine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_replication"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_start_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_stop_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_synthesis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Deoxyribose"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Double-stranded_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Endoplasmic_reticulum"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Eukaryotic_genetic_code"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Eukaryotic_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Exon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Extra-chromosomal_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Extra-chromosomal_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Function_of_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Gene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Gene_expression"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Gene_storage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Gene_transcription"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Gene_translation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Genetic_function_of_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Genome_coordinates"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Genome_number"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Genome_region"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Histone"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Homologous_chromosome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Intron"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Intronic_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Intronic_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Long_non-coding_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Mechanical_sensing"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Messenger_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Non-coding_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Non-coding_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Non-genetic_function_of_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Non-nuclear_chromosome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Phosphate_group"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Piwi-interacting_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Prokaryotic_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Propagating_genetic_information"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Protein-coding_gene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Protein_coding"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Protein_synthesis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA_gene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA_helicase"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA_nitrogenous_base"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA_nucleotide"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA_polymerase"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA_purine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA_pyrimidine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA_start_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RNA_stop_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Reference_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Ribose"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Ribosomal_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Ribosome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Single-stranded_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Single-stranded_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Sister_chromosome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Smal_nuclear_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Small_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Small_nuclear_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Small_nucleolar_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Structural_and_mechanical_support"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Structure_of_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Type_of_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Type_of_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Type_of_chromosomal_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Type_of_chromosome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Type_of_gene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Type_of_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Z-DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#cell_membrane"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#enzyme"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#microRNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#protein"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#transfer_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Nucleus/Nucleoid"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#contains"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#controls"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_antonym"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_area"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_format"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_goal"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_lexical_variant"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_link_with"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_manufacturer"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_method"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_mode"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_part"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_property"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_reference"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#has_version"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_antonym_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_area_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_format_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_goal_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_implemented_on"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_lexical_variant_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_located_in"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_location_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_measure_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_method_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_mode_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_outside_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_part_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_preceded_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_produced_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_property_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_referenced_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_required_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_result_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_used_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#is_version_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#precedes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#requires"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#use"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#has_chemical_name"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DNA_polymerase"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#2-oxy-4-aminopyrimidine"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Adenine_(A)"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cytosine_(C)"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Guanine_(G)"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Thymine_(T)"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Uracil_(U)"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:note"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#DNA_Codon"/>
+        <ObjectExactCardinality cardinality="3">
+            <ObjectProperty IRI="#contains"/>
+            <Class IRI="#DNA_nucleotide"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#RNA_codon"/>
+        <ObjectExactCardinality cardinality="3">
+            <ObjectProperty IRI="#contains"/>
+            <Class IRI="#RNA_nucleotide"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#Allele"/>
+        <Class IRI="#Type_of_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Arhaeal_Genome"/>
+        <Class IRI="#Prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cell_cycle_regulation"/>
+        <Class IRI="#Non-genetic_function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cell_division"/>
+        <Class IRI="#Cell_cycle"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cell_division"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#is_part_of"/>
+            <Class IRI="#Cell_cycle"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cell_growth"/>
+        <Class IRI="#Cell_cycle"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cell_growth"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#is_part_of"/>
+            <Class IRI="#Cell_cycle"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cell_organelle"/>
+        <Class IRI="#Cytoplasm"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cell_organelle"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#is_part_of"/>
+            <Class IRI="#Cytoplasm"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cell_wall"/>
+        <Class IRI="#Cell"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cell_wall"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#is_part_of"/>
+            <Class IRI="#Cell"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cellular_signaling"/>
+        <Class IRI="#Non-genetic_function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Chromosomal_DNA"/>
+        <Class IRI="#Chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Chromosomal_RNA"/>
+        <Class IRI="#Chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Chromosomal_protein"/>
+        <Class IRI="#Chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Chromosome"/>
+        <Class IRI="#Structure_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Chromosome__end_position"/>
+        <Class IRI="#Genome_coordinates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Chromosome__start_position"/>
+        <Class IRI="#Genome_coordinates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Chromosome_name"/>
+        <Class IRI="#Genome_coordinates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Circular_intronic_RNA"/>
+        <Class IRI="#Type_of_chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Coding_DNA"/>
+        <Class IRI="#Chromosomal_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Coding_RNA"/>
+        <Class IRI="#Chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Control_gene"/>
+        <Class IRI="#Type_of_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cytoplasm"/>
+        <Class IRI="#Cell"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Cytoplasm"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#is_part_of"/>
+            <Class IRI="#Cell"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA"/>
+        <Class IRI="#Structure_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_Codon"/>
+        <Class IRI="#Eukaryotic_genetic_code"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_Purine"/>
+        <Class IRI="#DNA_nitrogen_base"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_helicase"/>
+        <Class IRI="#enzyme"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_nitrogen_base"/>
+        <Class IRI="#DNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_nucleotide"/>
+        <Class IRI="#DNA_Codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_polymerase"/>
+        <Class IRI="#enzyme"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_pyrimidine"/>
+        <Class IRI="#DNA_nitrogen_base"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_replication"/>
+        <Class IRI="#Genetic_function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_start_codon"/>
+        <Class IRI="#DNA_Codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_stop_codon"/>
+        <Class IRI="#DNA_Codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_synthesis"/>
+        <Class IRI="#Genetic_function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Deoxyribose"/>
+        <Class IRI="#DNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Double-stranded_DNA"/>
+        <Class IRI="#Type_of_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Endoplasmic_reticulum"/>
+        <Class IRI="#Cell_organelle"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Eukaryotic_genetic_code"/>
+        <Class IRI="#Gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Eukaryotic_genome"/>
+        <Class IRI="#Type_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Exon"/>
+        <Class IRI="#Gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Extra-chromosomal_DNA"/>
+        <Class IRI="#Type_of_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Extra-chromosomal_RNA"/>
+        <Class IRI="#Type_of_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Function_of_genome"/>
+        <Class IRI="#Genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Gene"/>
+        <Class IRI="#Chromosomal_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Gene_expression"/>
+        <Class IRI="#Genetic_function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Gene_storage"/>
+        <Class IRI="#Genetic_function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Gene_transcription"/>
+        <Class IRI="#Gene_expression"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Gene_translation"/>
+        <Class IRI="#Gene_expression"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Genetic_function_of_genome"/>
+        <Class IRI="#Function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Genome_coordinates"/>
+        <Class IRI="#Reference_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Genome_number"/>
+        <Class IRI="#Reference_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Genome_region"/>
+        <Class IRI="#Genome_coordinates"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Histone"/>
+        <Class IRI="#Chromosomal_protein"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Homologous_chromosome"/>
+        <Class IRI="#Type_of_chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Intron"/>
+        <Class IRI="#Gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Intronic_DNA"/>
+        <Class IRI="#Type_of_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Intronic_RNA"/>
+        <Class IRI="#Type_of_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Long_non-coding_RNA"/>
+        <Class IRI="#Type_of_chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Mechanical_sensing"/>
+        <Class IRI="#Non-genetic_function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Messenger_RNA"/>
+        <Class IRI="#Single-stranded_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Non-coding_DNA"/>
+        <Class IRI="#Type_of_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Non-coding_RNA"/>
+        <Class IRI="#Type_of_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Non-genetic_function_of_genome"/>
+        <Class IRI="#Function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Non-nuclear_chromosome"/>
+        <Class IRI="#Type_of_chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Phosphate_group"/>
+        <Class IRI="#DNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Piwi-interacting_RNA"/>
+        <Class IRI="#Small_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Prokaryotic_genome"/>
+        <Class IRI="#Type_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Propagating_genetic_information"/>
+        <Class IRI="#Genetic_function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Protein-coding_gene"/>
+        <Class IRI="#Type_of_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Protein_coding"/>
+        <Class IRI="#Gene_expression"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Protein_synthesis"/>
+        <Class IRI="#Gene_expression"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA"/>
+        <Class IRI="#Structure_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA_codon"/>
+        <Class IRI="#Chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA_gene"/>
+        <Class IRI="#Chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA_helicase"/>
+        <Class IRI="#enzyme"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA_nitrogenous_base"/>
+        <Class IRI="#RNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA_nucleotide"/>
+        <Class IRI="#RNA_codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA_polymerase"/>
+        <Class IRI="#enzyme"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA_purine"/>
+        <Class IRI="#RNA_nitrogenous_base"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA_pyrimidine"/>
+        <Class IRI="#RNA_nitrogenous_base"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA_start_codon"/>
+        <Class IRI="#RNA_codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RNA_stop_codon"/>
+        <Class IRI="#RNA_codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Reference_genome"/>
+        <Class IRI="#Type_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Ribose"/>
+        <Class IRI="#RNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Ribosomal_RNA"/>
+        <Class IRI="#Type_of_chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Ribosome"/>
+        <Class IRI="#Cell_organelle"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Single-stranded_DNA"/>
+        <Class IRI="#Type_of_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Single-stranded_RNA"/>
+        <Class IRI="#Type_of_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Sister_chromosome"/>
+        <Class IRI="#Type_of_chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Smal_nuclear_RNA"/>
+        <Class IRI="#Type_of_chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Small_RNA"/>
+        <Class IRI="#Non-coding_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Small_nuclear_RNA"/>
+        <Class IRI="#Small_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Small_nucleolar_RNA"/>
+        <Class IRI="#Type_of_chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Structural_and_mechanical_support"/>
+        <Class IRI="#Non-genetic_function_of_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Structure_of_genome"/>
+        <Class IRI="#Genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Type_of_DNA"/>
+        <Class IRI="#DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Type_of_RNA"/>
+        <Class IRI="#RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Type_of_chromosomal_RNA"/>
+        <Class IRI="#Chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Type_of_chromosome"/>
+        <Class IRI="#Chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Type_of_gene"/>
+        <Class IRI="#Gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Type_of_genome"/>
+        <Class IRI="#Genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Z-DNA"/>
+        <Class IRI="#Type_of_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#cell_membrane"/>
+        <Class IRI="#Cell"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#cell_membrane"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#is_part_of"/>
+            <Class IRI="#Cell"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#enzyme"/>
+        <Class IRI="#protein"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#microRNA"/>
+        <Class IRI="#Small_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#transfer_RNA"/>
+        <Class IRI="#Non-coding_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Nucleus/Nucleoid"/>
+        <Class IRI="#Cell_organelle"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#enzyme"/>
+        <NamedIndividual IRI="#DNA_polymerase"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DNA_Purine"/>
+        <NamedIndividual IRI="#Adenine_(A)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#RNA_purine"/>
+        <NamedIndividual IRI="#Adenine_(A)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DNA_pyrimidine"/>
+        <NamedIndividual IRI="#Cytosine_(C)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#RNA_pyrimidine"/>
+        <NamedIndividual IRI="#Cytosine_(C)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DNA_Purine"/>
+        <NamedIndividual IRI="#Guanine_(G)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#RNA_purine"/>
+        <NamedIndividual IRI="#Guanine_(G)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DNA_pyrimidine"/>
+        <NamedIndividual IRI="#Thymine_(T)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#RNA_pyrimidine"/>
+        <NamedIndividual IRI="#Uracil_(U)"/>
+    </ClassAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#has_version"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#is_lexical_variant_of"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_antonym"/>
+        <ObjectProperty IRI="#is_antonym_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_format"/>
+        <ObjectProperty IRI="#is_format_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_goal"/>
+        <ObjectProperty IRI="#is_goal_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_lexical_variant"/>
+        <ObjectProperty IRI="#is_lexical_variant_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_manufacturer"/>
+        <ObjectProperty IRI="#is_produced_by"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_method"/>
+        <ObjectProperty IRI="#is_method_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_mode"/>
+        <ObjectProperty IRI="#is_mode_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_part"/>
+        <ObjectProperty IRI="#is_part_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_property"/>
+        <ObjectProperty IRI="#is_property_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_reference"/>
+        <ObjectProperty IRI="#is_referenced_by"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#has_version"/>
+        <ObjectProperty IRI="#is_version_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#is_located_in"/>
+        <ObjectProperty IRI="#is_location_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#is_preceded_by"/>
+        <ObjectProperty IRI="#precedes"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#is_required_by"/>
+        <ObjectProperty IRI="#requires"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#is_used_by"/>
+        <ObjectProperty IRI="#use"/>
+    </InverseObjectProperties>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="#is_area_of"/>
+    </InverseFunctionalObjectProperty>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="#is_method_of"/>
+    </InverseFunctionalObjectProperty>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="#is_mode_of"/>
+    </InverseFunctionalObjectProperty>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Allele</IRI>
+        <Literal>Each of two or more alternative forms of a gene that arise by mutation and are found at the same place on a chromosome.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Arhaeal_Genome</IRI>
+        <Literal>The complete genetic material of archaeal organisms, which are characterized by unique phylogenetic relationships and cellular features, with ongoing research revealing complex evolutionary links to Eukaryotes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Cell</IRI>
+        <Literal>Fundamental structural and functional unit of all living organisms that takes in nutrients, converts them into energy, carries out specialized functions, and contains the genetic material (DNA).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Cell_cycle</IRI>
+        <Literal>The life of a cell from its formation until it divides into two new cells, involving growth, DNA replication, and division, primarily split into Interphase (G1, S, G2) for growth and DNA copying, and the M phase (Mitosis/Meiosis &amp; Cytokinesis).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Cell_cycle_regulation</IRI>
+        <Literal>It refers to the control mechanisms that determine whether cells will divide, remain dormant, arrest, or undergo programmed cell death.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Cell_division</IRI>
+        <Literal>Splitting parent cell into two daughter cells, essential for growth, repair, and reproduction, involving DNA replication and separation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Cell_growth</IRI>
+        <Literal>The increase in a cell&apos;s mass and volume, a part of the cell cycle (G1/G2 phases) where cells accumulate nutrients, organelles, and proteins.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Cell_organelle</IRI>
+        <Literal>Specialized, subcellular structure within a cell that performs specific function necessary for life, similar to organs in a body.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Cell_wall</IRI>
+        <Literal>A strong, protective outer layer found in plants, fungi, bacteria, algae, and archaea, excluding animals.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Cellular_signaling</IRI>
+        <Literal>The fundamental process by which cells detect, interpret, and respond to external stimuli and environmental changes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Chromosomal_DNA</IRI>
+        <Literal>nuclear DNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Chromosomal_DNA</IRI>
+        <Literal>Long linear DNA molecule (in eukaryotes) or circular molecule (in prokaryotes) associated with histone and forms chromosome.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Chromosomal_RNA</IRI>
+        <Literal>A component of the chromosomes of higher organisms participated in sequence-specific interaction of chromosomal proteins with chromosomal DNA. A group of RNA molecules that localize to and interact with chromosomes to regulate structure, stability, and gene expression.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Chromosomal_protein</IRI>
+        <Literal>Protein that associates with DNA within chromosomes, playing crucial roles in DNA packaging, gene regulation, and chromosome structure.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Chromosome</IRI>
+        <Literal>A thread-like structure located inside the nucleus/nucleoid of cells, composed of DNA tightly coiled around proteins</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Chromosome__end_position</IRI>
+        <Literal>The end number of gene&apos;s location in the chromosome</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Chromosome__start_position</IRI>
+        <Literal>The first number of gene&apos;s location in the chromosome</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Chromosome_name</IRI>
+        <Literal>Species-specific name of chromosome.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Circular_intronic_RNA</IRI>
+        <Literal>ciRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Circular_intronic_RNA</IRI>
+        <Literal>A class of stable, circular non-coding RNAs derived from the lariat introns that remain after pre-mRNA splicing.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Coding_DNA</IRI>
+        <Literal>genomic DNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Coding_DNA</IRI>
+        <Literal>The complete set of DNA in an organism, containing all the genetic information necessary for its growth, development, and reproduction.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Coding_RNA</IRI>
+        <Literal>mRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Coding_RNA</IRI>
+        <Literal>messenger RNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Coding_RNA</IRI>
+        <Literal>The RNA type that carries genetic information from DNA to the ribosome to be translated into proteins.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Control_gene</IRI>
+        <Literal>A gene that controls the transcription of others in messenger RNA and is expressed at stable levels in all cells and conditions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Cytoplasm</IRI>
+        <Literal>All content within a eukaryotic or prokaryotic cell, enclosed by the cell membrane, including the organelles and excluding the nucleus in eukaryotic cells.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#DNA</IRI>
+        <Literal>DNA molecule</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#DNA</IRI>
+        <Literal>deoxyribonucleic_acid</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA</IRI>
+        <Literal>A polymer (macromolecule) that carries the genetic instructions for all living organisms, organized into a double helix structure, and its sequence of bases (adenine, guanine, cytosine, and thymine) encodes this information.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_Codon</IRI>
+        <Literal>A sequence of three consecutive DNA nucleotides that corresponds to a specific amino acid or stop signal during protein synthesis.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#DNA_Purine</IRI>
+        <Literal>Purine</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_Purine</IRI>
+        <Literal>A nitrogenous base which contains fused ring-like structure and has a nitrogenous group at 6th carbon in adenine and at 2nd carbon in guanine.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_helicase</IRI>
+        <Literal>ATP (Adenosine triphosphate)-dependent enzyme that unwinds double-stranded DNA into single strands by breaking hydrogen bonds, creating a replication fork.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#DNA_nitrogen_base</IRI>
+        <Literal>nucleobase</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_nitrogen_base</IRI>
+        <Literal>Nitrogen-containing, organic molecules (nucleobases) that form the genetic code within DNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_nucleotide</IRI>
+        <Literal>Fundamental building block of DNA, consisting of a deoxyribose sugar, a phosphate group, and one of four nitrogenous bases.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_polymerase</IRI>
+        <Literal>Enzyme that synthesizes new DNA molecules by assembling nucleotides, the building blocks of DNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#DNA_pyrimidine</IRI>
+        <Literal>Pyrimidine</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_pyrimidine</IRI>
+        <Literal>Single-ring nitrogenous base—cytosine (C) and thymine (T).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#DNA_replication</IRI>
+        <Literal>DNA copying</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_replication</IRI>
+        <Literal>Process of copying DNA, creating a new DNA molecule that is passed to the new daughter cell.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#DNA_start_codon</IRI>
+        <Literal>AUG</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_start_codon</IRI>
+        <Literal>A three-nucleotide sequence in DNA that signals the start of protein synthesis (translation) by ribosomes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#DNA_stop_codon</IRI>
+        <Literal>UAA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#DNA_stop_codon</IRI>
+        <Literal>UAG</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_stop_codon</IRI>
+        <Literal>A sequence of three nucleotides (a triplet) in DNA that signals the termination of protein synthesis (translation).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_synthesis</IRI>
+        <Literal>Biological process of creating new DNA strands from an existing template, essential for cell division, growth, and repair, involving enzymes like DNA polymerase to add complementary nucleotides (A, T, C, G) to form a new double helix in a semi-conservative manner.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Deoxyribose</IRI>
+        <Literal>pentose sugar</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Deoxyribose</IRI>
+        <Literal>A five-carbon sugar that acts as a fundamental structural component of DNA, forming the alternating sugar-phosphate backbone in chromosomal DNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Double-stranded_DNA</IRI>
+        <Literal>dsDNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Double-stranded_DNA</IRI>
+        <Literal>Molecular structure consisting of two strands that are intertwined, with the strands held together by hydrogen bonds between the bases.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Endoplasmic_reticulum</IRI>
+        <Literal>ER</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Endoplasmic_reticulum</IRI>
+        <Literal>Synthesizes proteins (rough ER) and lipids (smooth ER).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Eukaryotic_genetic_code</IRI>
+        <Literal>A set of instructions, written in the language of DNA and RNA, that tells cells how to build proteins, i.e. defining how the four-letter code of DNA is translated into the 20-letter code of amino acids.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Eukaryotic_genome</IRI>
+        <Literal>A string of DNA  in an organism with a nucleus, characterized by multiple, linear chromosomes packaged with proteins (histones) into chromatin, containing genes interrupted by introns (non-coding sequences) that are spliced out during RNA processing, plus vast amounts of non-coding DNA, and often includes mitochondrial and chloroplast DNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Exon</IRI>
+        <Literal>A polynucleotide sequence in a nucleic acid that codes information for protein synthesis and that is copied and spliced together with other such sequences to form messenger RNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Extra-chromosomal_DNA</IRI>
+        <Literal>DNA that exists outside of the standard chromosomes within a cell&apos;s nucleus, often appearing as small, circular, and highly active structures.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Extra-chromosomal_RNA</IRI>
+        <Literal>RNA molecules existing outside of chromosomes, often arising from extrachromosomal DNA (ecDNA) like plasmids or amplified gene copies, such as ribosomal RNA (rDNA)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Function_of_genome</IRI>
+        <Literal>Genome function includes storing all information required for growth, development, and, reproduction, as well as controlling protein production, managing gene regulation, ensuring replication, and facilitating repair.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Gene</IRI>
+        <Literal>A basic physical and functional unit of heredity made up of sequence of nucleotides in DNA. It is double-stranded, long-term storage molecule found in the nucleus, containing the full genetic blueprint.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Gene_expression</IRI>
+        <Literal>Fundamental process by which the information contained within a gene is used to transcription (DNA to RNA) and translation (RNA to protein).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Gene_storage</IRI>
+        <Literal>Preservation of genetic material (DNA/RNA) or data for biological research, clinical use, or as a long-term data storage medium.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Gene_transcription</IRI>
+        <Literal>The process of making an RNA copy of a gene&apos;s DNA sequence.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Gene_translation</IRI>
+        <Literal>The process by which the genetic code within a messenger RNA (mRNA) molecule is decoded to produce a specific sequence of amino acids, ultimately forming a protein.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Genetic_function_of_genome</IRI>
+        <Literal>A process of storing, expressing, and propagating genetic information to guide an organism&apos;s development and biological activities, including growth, reproduction, and appearance.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Genome</IRI>
+        <Literal>The complete set of DNA (genetic material) in an organism.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Genome_coordinates</IRI>
+        <Literal>A standardized system used to pinpoint the exact location of genetic elements (genes, variants, mutations) on a chromosome.Typically follows the structure of chromosome, start position, end position, and often the strand (+ for forward, - for reverse).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Genome_number</IRI>
+        <Literal>The total number of protein-coding genes in a genome.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Genome_region</IRI>
+        <Literal>Any functional unit within the genome, that contains genes, regulatory elements, or other functional components.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Histone</IRI>
+        <Literal>Histone_chromosomal_protein</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Histone</IRI>
+        <Literal>Highly basic proteins found in eukaryotic cell nuclei that act as spools for DNA, organizing it into compact structural units called nucleosomes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Homologous_chromosome</IRI>
+        <Literal>One of pairs of chromosomes from the one parent that contain the same genetic information, which are separated in anaphase I of meiosis.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Intron</IRI>
+        <Literal>A nucleotide non-coding sequence whithin gene, segment of DNA or RNA that is removed during RNA splicing.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Intronic_DNA</IRI>
+        <Literal>The sequence of DNA in between exons that is initially copied into RNA, but is cut out of the final, mature messenger RNA transcript.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Intronic_RNA</IRI>
+        <Literal>RNA molecules that are transcribed from the intronic regions of genes, which are non-coding sequences located between exons.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Long_non-coding_RNA</IRI>
+        <Literal>lncRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Long_non-coding_RNA</IRI>
+        <Literal>A diverse class of RNA transcripts longer than 200 nucleotides that are not translated into proteins.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Mechanical_sensing</IRI>
+        <Literal>The transduction of physical stimuli—such as pressure, force, vibration, and strain—into measurable electrical or biochemical signals. Genome helps cells sense and respond to mechanical forces from their environment.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Messenger_RNA</IRI>
+        <Literal>coding RNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Messenger_RNA</IRI>
+        <Literal>iRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Messenger_RNA</IRI>
+        <Literal>informational RNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Messenger_RNA</IRI>
+        <Literal>mRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Messenger_RNA</IRI>
+        <Literal>A type of single-stranded RNA molecule that plays a vital role in protein synthesis. It carries genetic information from DNA in the cell&apos;s nucleus to the cytoplasm, where proteins are made.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Non-coding_DNA</IRI>
+        <Literal>ncDNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Non-coding_DNA</IRI>
+        <Literal>The portions of an organism&apos;s genome that do not code for proteins and plays crucial regulatory roles in gene expression and other cellular processes. It encompasses a variety of functional elements, including promoters, enhancers, and sequences transcribed into non-coding RNA molecules.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Non-coding_RNA</IRI>
+        <Literal>Functional RNA molecules transcribed from DNA that are not translated into proteins.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Non-genetic_function_of_genome</IRI>
+        <Literal>Consists of organizing the cell, acting as a scaffold for signaling molecules, influencing nuclear structure, and mediating mechanical responses.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Non-nuclear_chromosome</IRI>
+        <Literal>extranuclear DNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Non-nuclear_chromosome</IRI>
+        <Literal>Chromosome located outside cell nucleus, primarily in organelles, often existing as small, circular DNA molecules.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Piwi-interacting_RNA</IRI>
+        <Literal>piRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Prokaryotic_genome</IRI>
+        <Literal>The total genetic material of a prokaryote, typically consisting of a single, circular double-stranded DNA molecule.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Propagating_genetic_information</IRI>
+        <Literal>The transmission of DNA, the fundamental molecule storing hereditary instructions, from parents to offspring (vertical) or between organisms (horizontal).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Protein-coding_gene</IRI>
+        <Literal>Gene that carry the instructions (the code) to produce a particular protein, acting as the fundamental unit of heredity.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Protein_coding</IRI>
+        <Literal>The process of building a functional protein by DNA or RNA sequences that contain the instructions, read in three-nucleotide codons.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Protein_synthesis</IRI>
+        <Literal>Fundamental biological process where cells build proteins from amino acids, guided by genetic instructions from DNA, involving two main stages: transcription, and translation. Protein synthesis is actually the final, culminating stage of gene expression</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#RNA</IRI>
+        <Literal>RNA molecule</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#RNA</IRI>
+        <Literal>ribonucleic acid</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#RNA</IRI>
+        <Literal>A nucleic acid, polymeric single-stranded crucial molecule in all living organisms, consisting of nucleotide monomers, with ribose as the sugar component. It plays a vital role in various cellular functions, including protein synthesis and gene expression.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#RNA_codon</IRI>
+        <Literal>Sequence of three consecutive nucleotides (a trinucleotide) on a messenger RNA (mRNA) molecule that specifies a particular amino acid or signals the start/stop of protein synthesis during translation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#RNA_gene</IRI>
+        <Literal>DNA sequence transcribed into RNA molecules that function directly within the cell, rather than being translated into proteins. Single-stranded, temporary, and functional copy used to produce proteins.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#RNA_helicase</IRI>
+        <Literal>Enzyme that utilizes energy from NTP (nucleoside triphosphate) hydrolysis to unwind double-stranded RNA molecules and can disrupt RNA–protein interactions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#RNA_nucleotide</IRI>
+        <Literal>ribonucleotide</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#RNA_nucleotide</IRI>
+        <Literal>Fundamental building block of ribonucleic acid (RNA), consisting of a ribose sugar, a phosphate group, and one of four nitrogenous bases: Adenine (A), Uracil (U), Guanine (G), or Cytosine (C).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>#RNA_polymerase</IRI>
+        <Literal>RNAP</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#RNA_polymerase</IRI>
+        <Literal>A fundamental enzyme in all living organisms, responsible for transcribing DNA into RNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#RNA_start_codon</IRI>
+        <Literal>A three-nucleotide sequence in messenger RNA (mRNA) that signals the start of protein synthesis (translation) by ribosomes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#RNA_stop_codon</IRI>
+        <Literal>A sequence of three nucleotides (a triplet) in messenger RNA (mRNA) that signals the termination of protein synthesis (translation).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Reference_genome</IRI>
+        <Literal>A standardized, representative DNA sequence assembly (such as GRCh38 for humans) used as a base map for aligning, comparing, and analyzing newly sequenced genomic data.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Ribose</IRI>
+        <Literal>A five-carbon simple sugar, a carbohydrate, and a key component of RNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Ribosomal_RNA</IRI>
+        <Literal>rRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Ribosomal_RNA</IRI>
+        <Literal>A fundamental component of the ribosome, a molecular machine translating genetic information from messenger mRNA into specific protein sequences.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Ribosome</IRI>
+        <Literal>Assemble proteins based on genetic code.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Single-stranded_DNA</IRI>
+        <Literal>ssDNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Single-stranded_DNA</IRI>
+        <Literal>A single DNA strand that is created during the replication process of DNA. The replication of single-stranded DNA forms two separate single-stranded chromosomes that join together to form double-stranded DNA (dsDNA). It exists also in class II of viruses known as the Parvoviridae and bacteriophages called microviridae.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Single-stranded_RNA</IRI>
+        <Literal>A nucleic acid molecule consisting of just one strand.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Sister_chromosome</IRI>
+        <Literal>Identical copy of a single chromosome formed during DNA replication (S phase).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Smal_nuclear_RNA</IRI>
+        <Literal>snRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Smal_nuclear_RNA</IRI>
+        <Literal>A class of short (avg. 150 nt), non-coding RNA molecules localized in the eukaryotic nucleus, essential for pre-mRNA processing, particularly splicing.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Small_nuclear_RNA</IRI>
+        <Literal>snRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Small_nucleolar_RNA</IRI>
+        <Literal>snoRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Small_nucleolar_RNA</IRI>
+        <Literal>Short, non-coding RNAs located in the nucleolus, essential for modifying ribosomal RNA (rRNA) and small nuclear RNA (snRNA) to aid in ribosome assembly and function.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Structural_and_mechanical_support</IRI>
+        <Literal>Critical component designed to stabilize, hold, and transfer loads from structures or machinery to a foundation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Structure_of_genome</IRI>
+        <Literal>The overall organization, arrangement, and packaging of an organism&apos;s DNA, encompassing its gene sequences, non-coding regions, and 3D spatial architecture within the cell nucleus.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Type_of_genome</IRI>
+        <Literal>A genome type defines the molecular structure and composition of an organism&apos;s or virus&apos;s genetic material, crucial for identifying biological function and inheritance patterns.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Z-DNA</IRI>
+        <Literal>A left-handed double helix with structure consisting of major and minor grooves. It can be found in bacteria, eukaryotes and viruses.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#cell_membrane</IRI>
+        <Literal>A thin covering, vital, semipermeable barrier enclosing all cells, controlling what enters and exits.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#enzyme</IRI>
+        <Literal>A protein that acts as a biological catalyst, speeding up chemical reactions in living organisms without being consumed in the process (as cellular processes, including digestion, DNA replication, and cellular metabolism etc).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#microRNA</IRI>
+        <Literal>miRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#protein</IRI>
+        <Literal>Large molecule that comprises one or more long chains of amino- acid residues linked together by peptide bonds. It performs a vast array of functions within organisms, including catalysing metabolic reactions, DNA replication, responding to stimuli, providing structure to cells and organisms, and transporting molecules from one location to another.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#transfer_RNA</IRI>
+        <Literal>tRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#transfer_RNA</IRI>
+        <Literal>A crucial molecule in protein synthesis, acting as an adaptor between mRNA and the amino acids being added to a growing protein chain.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Guanine_(G)</IRI>
+        <Literal>One of the building blocks of DNA and RNA, nitrogenous base, pairing with cytosine (C) to form stable genetic code, and is a purine derivative with a distinctive double-ring structure (C₅H₅N₅O).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Nucleus/Nucleoid</IRI>
+        <Literal>Stores genetic information (DNA) and controls cell activities.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.w3.org/2002/07/owl#owl:Thing</IRI>
+        <Literal>Things</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
+        <IRI>http://www.w3.org/2002/07/owl#owl:Thing</IRI>
+        <Literal>Things</Literal>
+    </AnnotationAssertion>
+    <SubAnnotationPropertyOf>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+    </SubAnnotationPropertyOf>
+    <SubAnnotationPropertyOf>
+        <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+    </SubAnnotationPropertyOf>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
