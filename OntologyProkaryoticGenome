@@ -1,0 +1,1541 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/boriana/ontologies/2025/6/ProkaryoticGenome.owl"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/boriana/ontologies/2025/6/ProkaryoticGenome.owl">
+    <Prefix name="" IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/ProkaryoticGenome.owl"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="skos" IRI="http://www.w3.org/2004/02/skos/core#"/>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal></Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Allele"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Bacterial_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Cellular_signaling_in_prokarotes"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Control_gene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Purine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nitrogen_base"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nucleotide"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_pyrimidine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_start_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_stop_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Deoxyribose"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Exon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Function_of_prokaryotic_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_Function"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_code"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Histone-like_protein"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Long_non-coding_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Mechanical_sensing_in_prokaryotes"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-coding_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-genetic_Function"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Phosphate_group"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Procaryotic_cell_membrane"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokarotic_extra-chromosomal_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_gene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_replication"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_synthesis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_nucleotide"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_cycle_regulation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_organelle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_wall"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_protein"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_coding_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cytoplasm"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_expression"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_storage"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_transcription"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_translation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_non-coding_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_protein_coding"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_protein_synthesis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_ribose"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_ribosomal_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_transfer_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokarytic_intronic_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Propagating_prokariotic_genetic_information"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Protein-coding_gene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_gene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_nitrogenous_base"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_purine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_pyrimidine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_start_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_stop_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Single-stranded_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Smal_nuclear_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Small_nucleolar_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Structural_and_mechanical_support_in_prokaryotes"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Structure_of_prokaryotic_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_gene"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic__chromosomal_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Antisense_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Archaerial_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#B_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Circular_prokaryotic_chromosome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_nitrogenous_base"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_purine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DNA_pyrimidine"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Deoxyribose"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Linear_prokaryotic_chromosome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Multipartite_prokaryotic_genome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Nucleoid"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Operon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Plasmid"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Prokaryotic_DNA_codon"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Prokaryotic_DNA_nucleotide"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Prokaryotic_extra-chromosomal_DNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Prokaryotic_ribosome"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Promoter"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Riboswitch"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Small_RNA"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Terminator"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Type_of_prokaryotic_chromosome"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#contains"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#controls"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_antonym"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_area"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_format"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_goal"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_lexical_variant"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_link_with"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_manufacturer"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_method"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_mode"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_part"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_property"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_reference"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_version"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_antonym_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_area_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_format_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_goal_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_implemented_on"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_lexical_variant_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_located_in"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_location_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_measure_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_method_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_mode_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_outside_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_part_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_preceded_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_produced_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_property_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_referenced_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_required_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_result_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_used_by"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_version_of"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#precedes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#requires"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#use"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_chemical_name"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_polymerase"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#2-oxy-4-aminopyrimidine"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Adenine_(A)"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Cytosine_(C)"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Guanine_(G)"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Thymine_(T)"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Uracil_(U)"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:note"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Codon"/>
+        <ObjectExactCardinality cardinality="3">
+            <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#contains"/>
+            <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nucleotide"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_codon"/>
+        <ObjectExactCardinality cardinality="3">
+            <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#contains"/>
+            <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_nucleotide"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Allele"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Bacterial_genome"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Cellular_signaling_in_prokarotes"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-genetic_Function"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Control_gene"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Codon"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_code"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Purine"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nitrogen_base"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nitrogen_base"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nucleotide"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_pyrimidine"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nitrogen_base"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_start_codon"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_stop_codon"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Deoxyribose"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Exon"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Function_of_prokaryotic_genome"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_Function"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Function_of_prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_code"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Histone-like_protein"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_protein"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Long_non-coding_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic__chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Mechanical_sensing_in_prokaryotes"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-genetic_Function"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-coding_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-genetic_Function"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Function_of_prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Phosphate_group"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Procaryotic_cell_membrane"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Procaryotic_cell_membrane"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_part_of"/>
+            <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokarotic_extra-chromosomal_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Structure_of_prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_gene"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_replication"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_Function"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_synthesis"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_Function"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Structure_of_prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_codon"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_nucleotide"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_cycle_regulation"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-genetic_Function"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_organelle"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cytoplasm"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_organelle"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_part_of"/>
+            <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cytoplasm"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_wall"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_wall"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_part_of"/>
+            <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_DNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_protein"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosome"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Structure_of_prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_coding_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cytoplasm"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cytoplasm"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_part_of"/>
+            <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_expression"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_Function"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_storage"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_Function"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_transcription"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_expression"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_translation"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_expression"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_non-coding_DNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_protein_coding"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_expression"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_protein_synthesis"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_expression"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_ribose"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_ribosomal_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic__chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_transfer_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-coding_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokarytic_intronic_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Propagating_prokariotic_genetic_information"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_Function"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Protein-coding_gene"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_gene"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_nitrogenous_base"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_purine"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_nitrogenous_base"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_pyrimidine"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_nitrogenous_base"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_start_codon"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_stop_codon"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Single-stranded_DNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Smal_nuclear_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic__chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Small_nucleolar_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic__chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Structural_and_mechanical_support_in_prokaryotes"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-genetic_Function"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Structure_of_prokaryotic_genome"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_gene"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_DNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic__chromosomal_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_genome"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Antisense_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokarotic_extra-chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Archaerial_genome"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_genome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#B_DNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Circular_prokaryotic_chromosome"/>
+        <Class IRI="#Type_of_prokaryotic_chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_nitrogenous_base"/>
+        <Class IRI="#Prokaryotic_DNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_purine"/>
+        <Class IRI="#DNA_nitrogenous_base"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DNA_pyrimidine"/>
+        <Class IRI="#DNA_nitrogenous_base"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Deoxyribose"/>
+        <Class IRI="#Prokaryotic_DNA_nucleotide"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Linear_prokaryotic_chromosome"/>
+        <Class IRI="#Type_of_prokaryotic_chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Multipartite_prokaryotic_genome"/>
+        <Class IRI="#Type_of_prokaryotic_chromosome"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Nucleoid"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_organelle"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Operon"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Plasmid"/>
+        <Class IRI="#Prokaryotic_extra-chromosomal_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Prokaryotic_DNA_codon"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Prokaryotic_DNA_nucleotide"/>
+        <Class IRI="#Prokaryotic_DNA_codon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Prokaryotic_extra-chromosomal_DNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_DNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Prokaryotic_ribosome"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_organelle"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Promoter"/>
+        <Class IRI="#Operon"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Riboswitch"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokarotic_extra-chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Small_RNA"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokarotic_extra-chromosomal_RNA"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Terminator"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_gene"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Type_of_prokaryotic_chromosome"/>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosome"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Purine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Adenine_(A)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_purine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Adenine_(A)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DNA_purine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Adenine_(A)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_pyrimidine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Cytosine_(C)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_pyrimidine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Cytosine_(C)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DNA_pyrimidine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Cytosine_(C)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Purine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Guanine_(G)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_purine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Guanine_(G)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DNA_purine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Guanine_(G)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_pyrimidine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Thymine_(T)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DNA_pyrimidine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Thymine_(T)"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_pyrimidine"/>
+        <NamedIndividual IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Uracil_(U)"/>
+    </ClassAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_version"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_lexical_variant_of"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_antonym"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_antonym_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_format"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_format_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_goal"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_goal_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_lexical_variant"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_lexical_variant_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_manufacturer"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_produced_by"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_method"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_method_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_mode"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_mode_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_part"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_part_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_property"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_property_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_reference"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_referenced_by"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#has_version"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_version_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_located_in"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_location_of"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_preceded_by"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#precedes"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_required_by"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#requires"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_used_by"/>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#use"/>
+    </InverseObjectProperties>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_area_of"/>
+    </InverseFunctionalObjectProperty>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_method_of"/>
+    </InverseFunctionalObjectProperty>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#is_mode_of"/>
+    </InverseFunctionalObjectProperty>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Allele</IRI>
+        <Literal>Each of two or more alternative forms of a gene that arise by mutation and are found at the same place on a chromosome.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Bacterial_genome</IRI>
+        <Literal>A complete set of genetic material (DNA) within a single bacterial cell, containing all the information for its structure and function. It typically consists of a single, closed-circular chromosome located in the nucleoid region, along with smaller circular DNA molecules known as plasmids.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Cellular_signaling_in_prokarotes</IRI>
+        <Literal>cell-cell communication</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Cellular_signaling_in_prokarotes</IRI>
+        <Literal>It primarily occurs through quorum sensing, where bacteria produce and detect chemical signaling molecules called autoinducers to monitor population density and coordinate behaviors like biofilm formation and virulence.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Control_gene</IRI>
+        <Literal>A gene that controls the transcription of others in messenger RNA and is expressed at stable levels in all cells and conditions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Codon</IRI>
+        <Literal>A sequence of three consecutive DNA nucleotides that corresponds to a specific amino acid or stop signal during protein synthesis.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Purine</IRI>
+        <Literal>Purine</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_Purine</IRI>
+        <Literal>A nitrogenous base which contains fused ring-like structure and has a nitrogenous group at 6th carbon in adenine and at 2nd carbon in guanine.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:seeAlso"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nitrogen_base</IRI>
+        <Literal>nucleobase</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nitrogen_base</IRI>
+        <Literal>Nitrogen-containing, organic molecules (nucleobases) that form the genetic code within DNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_nucleotide</IRI>
+        <Literal>Fundamental building block of DNA, consisting of a deoxyribose sugar, a phosphate group, and one of four nitrogenous bases.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_pyrimidine</IRI>
+        <Literal>Pyrimidine</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_pyrimidine</IRI>
+        <Literal>Single-ring nitrogenous base—cytosine (C) and thymine (T).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_start_codon</IRI>
+        <Literal>AUG</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_start_codon</IRI>
+        <Literal>A three-nucleotide sequence in DNA that signals the start of protein synthesis (translation) by ribosomes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_stop_codon</IRI>
+        <Literal>UAA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_stop_codon</IRI>
+        <Literal>UAG</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#DNA_stop_codon</IRI>
+        <Literal>A sequence of three nucleotides (a triplet) in DNA that signals the termination of protein synthesis (translation).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Deoxyribose</IRI>
+        <Literal>pentose sugar</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Deoxyribose</IRI>
+        <Literal>A five-carbon sugar that acts as a fundamental structural component of DNA, forming the alternating sugar-phosphate backbone in chromosomal DNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Exon</IRI>
+        <Literal>A polynucleotide sequence in a nucleic acid that codes information for protein synthesis and that is copied and spliced together with other such sequences to form messenger RNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Function_of_prokaryotic_genome</IRI>
+        <Literal>Genome function includes storing all information required for growth, development, and, reproduction, as well as controlling protein production, managing gene regulation, ensuring replication, and facilitating repair.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_Function</IRI>
+        <Literal>A process of storing, expressing, and propagating genetic information to guide an organism&apos;s development and biological activities, including growth, reproduction, and appearance.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Genetic_code</IRI>
+        <Literal>A set of instructions, written in the language of DNA and RNA, that tells cells how to build proteins, i.e. defining how the four-letter code of DNA is translated into the 20-letter code of amino acids.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Histone-like_protein</IRI>
+        <Literal>Chromatin-organizing proteins in archaea and some bacteria.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Long_non-coding_RNA</IRI>
+        <Literal>lncRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Mechanical_sensing_in_prokaryotes</IRI>
+        <Literal>It denotes to detect and respond to environmental physical cues, such as surface contact, shear stress, and osmotic pressure, by altering gene expression, metabolism, and behavior.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-coding_RNA</IRI>
+        <Literal>Functional RNA molecules transcribed from DNA that are not translated into proteins.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Non-genetic_Function</IRI>
+        <Literal>biological processes mediated by cellular components—such as DNA, RNA, and proteins—that do not rely on the direct, inherited coding sequence of DNA to produce a protein. Instead, these functions arise from structural, physical, or regulatory interactions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Procaryotic_cell_membrane</IRI>
+        <Literal>A thin, selectively permeable lipid bilayer that surrounds the cytoplasm of bacteria and archaea, acting as a barrier between the cell and its environment.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokarotic_extra-chromosomal_RNA</IRI>
+        <Literal>ecRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokarotic_extra-chromosomal_RNA</IRI>
+        <Literal>RNA molecules existing outside of chromosomes, often arising from extrachromosomal DNA (ecDNA) like plasmids or amplified gene copies, such as ribosomal RNA (rDNA)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA</IRI>
+        <Literal>Prokaryotic DNA molecule</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA</IRI>
+        <Literal>Prokaryotic deoxyribonucleic_acid</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA</IRI>
+        <Literal>A single, circular chromosome located in a nucleoid.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_replication</IRI>
+        <Literal>DNA copying</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_replication</IRI>
+        <Literal>A rapid, high-fidelity, semiconservative process occurring in the cytoplasm, characterized by a single origin of replication and bidirectional growth. It involves three key stages—initiation, elongation, and termination—driven by enzymes like DNA helicase and DNA polymerase, forming two replication forks.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_DNA_synthesis</IRI>
+        <Literal>A fast, bidirectional, semiconservative process occurring in the cytoplasm, typically initiating at a single origin (OriC) on the circular chromosome.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA</IRI>
+        <Literal>Prokaryotic ribonucleic acid</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA</IRI>
+        <Literal>A single-stranded nucleic acid synthesized in the cytoplasm by a single type of RNA polymerase, which transcribes all RNA classes (mRNA, tRNA, rRNA) without splicing.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_codon</IRI>
+        <Literal>Sequence of three consecutive nucleotides (a trinucleotide) on a messenger RNA (mRNA) molecule that specifies a particular amino acid or signals the start/stop of protein synthesis during translation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_nucleotide</IRI>
+        <Literal>ribonucleotide</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_RNA_nucleotide</IRI>
+        <Literal>Building block of single-stranded RNA, consisting of a ribose sugar, a phosphate group, and one of four nitrogenous bases: Adenine (A), Cytosine (C), Guanine (G), or Uracil (U).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell</IRI>
+        <Literal>Small, simple, single-celled organism lacking a nucleus and membrane-bound organelles</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_cycle_regulation</IRI>
+        <Literal>The cell cycle in prokaryotes is regulated by protein phosphorylation, proteolysis, and master transcription regulators like CtrA, ensuring DNA replicates only once per cycle.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_organelle</IRI>
+        <Literal>Non-membrane-bound structures such as 70S ribosomes for protein synthesis, a nucleoid region holding naked circular DNA, plasmids, and a cytoplasm.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cell_wall</IRI>
+        <Literal>Rigid, protective outer layers located outside the plasma membrane in bacteria and archaea, maintaining cell shape and preventing osmotic lysis.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_DNA</IRI>
+        <Literal>nuclear DNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_DNA</IRI>
+        <Literal>Usually a single, large, double-stranded DNA molecule located in nucleoid, highly supercoiled and associated with nucleoid-associated proteins (NAPs).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_RNA</IRI>
+        <Literal>Single, circular, double-stranded DNA molecules found in the cytoplasm&apos;s nucleoid region rather than a membrane-bound nucleus.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_protein</IRI>
+        <Literal>NAP</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_protein</IRI>
+        <Literal>Nucleoidassociated protein</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosomal_protein</IRI>
+        <Literal>Protein that associates with DNA within chromosomes, playing crucial roles in DNA packaging, gene regulation, and chromosome structure.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosome</IRI>
+        <Literal>Rare, some prokaryotic chromosome have linear DNA (e.g. Borrelia burgdorferi).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_chromosome</IRI>
+        <Literal>Circular chromosome located in nucleoid and uses supercoiling and nucleoid-associated proteins to compact DNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_coding_RNA</IRI>
+        <Literal>mRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_coding_RNA</IRI>
+        <Literal>messenger RNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_coding_RNA</IRI>
+        <Literal>It acts as the direct transcript from DNA that is translated into proteins to perform cellular functions, frequently polycistronic (encoding multiple proteins on one transcript) and produced from operons.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_cytoplasm</IRI>
+        <Literal>Gelatinous, water-based substance (cytosol) enclosed within the plasma membrane of bacteria and archaea, occupying the entire cell interior.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_expression</IRI>
+        <Literal>Gene expression primarily regulated at the transcriptional level through operons, allowing rapid adaptation to environmental changes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_storage</IRI>
+        <Literal>I refers to how bacteria and archaea organize, contain, and maintain their genetic material, which is primarily housed in a specialized cytoplasmic region, often with supplementary DNA molecules.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_transcription</IRI>
+        <Literal>The process of copying DNA into RNA in bacteria and archaea, occurring in the cytoplasm and often coupled with translation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_gene_translation</IRI>
+        <Literal>Gene translation as rapid, cytoplasmic process of synthesizing proteins from mRNA, often occurring simultaneously with transcription (coupled).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_genome</IRI>
+        <Literal>The total genetic material of a prokaryote, typically consisting of a single, circular double-stranded DNA molecule.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_non-coding_DNA</IRI>
+        <Literal>ncDNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_non-coding_DNA</IRI>
+        <Literal>A small, efficient portion (roughly 6–14%) of bacterial and archaeal genomes, primarily consisting of intergenic regions, regulatory sequences, and CRISPR arrays.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_protein_coding</IRI>
+        <Literal>Protein coding characterized by compact, circular DNAs using polycistronic mRNA, where one transcript often encodes multiple proteins, commonly organized into operons.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_protein_synthesis</IRI>
+        <Literal>The rapid, two-step process of transcription and translation occurring simultaneously in the cytoplasm. DNA is transcribed into mRNA, which is immediately translated by 70S ribosomes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_ribose</IRI>
+        <Literal>A five-carbon simple sugar.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_ribosomal_RNA</IRI>
+        <Literal>rRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_ribosomal_RNA</IRI>
+        <Literal>A fundamental component of the ribosome, a molecular machine translating genetic information from messenger mRNA into specific protein sequences.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_transfer_RNA</IRI>
+        <Literal>tRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokaryotic_transfer_RNA</IRI>
+        <Literal>Single-stranded RNA molecule nucleotides) that transport amino acids to the ribosome during translation, matching specific amino acids to mRNA codons via a three-nucleotide anticodon.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Prokarytic_intronic_RNA</IRI>
+        <Literal>It is self-splicing ribozyme, primarily group I and group II intron. This intron can excise themself from RNA transcripts without external machinery and are often found in tRNA or rRNA genes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Propagating_prokariotic_genetic_information</IRI>
+        <Literal>It occurs primarily through vertical transmission during asexual reproduction, supplemented by various mechanisms of horizontal gene transfer (HGT) that enable rapid adaptation. The genetic material is directly exposed to the cytoplasm and can be quickly replicated and transferred.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Protein-coding_gene</IRI>
+        <Literal>Gene that carry the instructions (the code) to produce a particular protein, acting as the fundamental unit of heredity.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_gene</IRI>
+        <Literal>RNA genes (or transcripts) are transient, single-stranded, ribose-sugar copies of DNA used to transport instructions for protein synthesis to the cytoplasm, using uracil instead of thymine. They act as a temporary messenger (mRNA), transporter (tRNA), or functional component (rRNA) to execute instructions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_start_codon</IRI>
+        <Literal>AUG, GUG, or UUG</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#RNA_stop_codon</IRI>
+        <Literal>Translation terminates at UAA, UAG, or UGA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Single-stranded_DNA</IRI>
+        <Literal>ssDNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Single-stranded_DNA</IRI>
+        <Literal>A single DNA strand that is created during the replication process of DNA. The replication of single-stranded DNA forms two separate single-stranded chromosomes that join together to form double-stranded DNA (dsDNA). It exists also in class II of viruses known as the Parvoviridae and bacteriophages called microviridae.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Smal_nuclear_RNA</IRI>
+        <Literal>snRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Small_nucleolar_RNA</IRI>
+        <Literal>snoRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Structural_and_mechanical_support_in_prokaryotes</IRI>
+        <Literal>It is primarily provided by an external, rigid cell wall, which acts as an exoskeleton to protect against osmotic pressure and maintain cell shape. This structure is supplemented by an internal, dynamic cytoskeleton that directs growth and a surface S-layer for added stability.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Structure_of_prokaryotic_genome</IRI>
+        <Literal>The structure of prokaryotic genome (bacteria and archaea) is characterized by its compact, efficient organization designed for rapid replication and adaptation. It is primarily defined by a lack of a membrane-bound nucleus, with the genetic material residing in a region of the cytoplasm known as the nucleoid.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Type_of_prokaryotic_genome</IRI>
+        <Literal>A genome type defines the molecular structure and composition of an organism&apos;s or virus&apos;s genetic material, crucial for identifying biological function and inheritance patterns.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>http://www.semanticweb.org/boriana/ontologies/2025/6/Genome.owl#Guanine_(G)</IRI>
+        <Literal>One of the building blocks of DNA and RNA, nitrogenous base, pairing with cytosine (C) to form stable genetic code, and is a purine derivative with a distinctive double-ring structure (C₅H₅N₅O).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Antisense_RNA</IRI>
+        <Literal>asRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Antisense_RNA</IRI>
+        <Literal>This RNA regulate the initiation of plasmid replication, ensuring the plasmid is not lost and does not over-replicate, which would stress the host cell.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Archaerial_genome</IRI>
+        <Literal>A complete set of genetic material (DNA) within an archaeon, characterized as mosaics, combining features similar to bacteria in their physical structure with informational machinery (transcription and translation) that resembles eukaryotes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#B_DNA</IRI>
+        <Literal>A right-handed double helix in opposite directions. The structure is asymmetrical with major grooves and minor grooves present alternatively.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Circular_prokaryotic_chromosome</IRI>
+        <Literal>Chromosome with supercoiled DNA is a closed circle condensed with NAP.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#DNA_nitrogenous_base</IRI>
+        <Literal>Four molecular building blocks—adenine (A), thymine (T), cytosine (C), and guanine (G)—that encode genetic information within the DNA double helix.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Deoxyribose</IRI>
+        <Literal>A five-carbon monosaccharide sugar (pentose) that serves as a critical structural component of DNA.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Multipartite_prokaryotic_genome</IRI>
+        <Literal>Consisting of Two or three circular chromosomes</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Nucleoid</IRI>
+        <Literal>An organelle in the prokaryotic cell, which is not separated from the rest of the cytoplasm by a membrane and in that is located circular DNA molecule.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Operon</IRI>
+        <Literal>A set of genes that are regulated together and controlled by a single promoter.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Plasmid</IRI>
+        <Literal>plasmid DNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Plasmid</IRI>
+        <Literal>A small, circular, double-stranded DNA molecule, separate from chromosomal DNA, that replicates independently within bacterial cells and some eukaryotes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Prokaryotic_DNA_nucleotide</IRI>
+        <Literal>Deoxyribose sugar, phosphate group, and nitrogenous bases (A, T, G, C), typically organized as a single, circular chromosome in the cytoplasm, often organized by NAP proteins rather than histones.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Prokaryotic_extra-chromosomal_DNA</IRI>
+        <Literal>Genetic material, primarily plasmids, existing outside the nucleoid, often as small, circular, or linear double-stranded molecules.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Prokaryotic_ribosome</IRI>
+        <Literal>Small, non-membrane-bound structures (70S) responsible for protein synthesis</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Promoter</IRI>
+        <Literal>Segment where RNA polymerase binds to start transcription.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Riboswitch</IRI>
+        <Literal>Found in the untranslated regions of mRNA, this RNA structure control the expression of genes by changing conformation upon binding to specific metabolites.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <IRI>#Small_RNA</IRI>
+        <Literal>sRNA</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Small_RNA</IRI>
+        <Literal>This RNA acts as regulators in stress responses (e.g., acid stress) and contribute to pathogenicity by regulating genes that help bacteria evade host defenses.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:definition"/>
+        <IRI>#Terminator</IRI>
+        <Literal>A sequence that signals the end of transcription.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://www.w3.org/2002/07/owl#owl:Thing</IRI>
+        <Literal>Things</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
+        <IRI>http://www.w3.org/2002/07/owl#owl:Thing</IRI>
+        <Literal>Things</Literal>
+    </AnnotationAssertion>
+    <SubAnnotationPropertyOf>
+        <AnnotationProperty abbreviatedIRI="skos:altLabel"/>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+    </SubAnnotationPropertyOf>
+    <SubAnnotationPropertyOf>
+        <AnnotationProperty abbreviatedIRI="skos:prefLabel"/>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+    </SubAnnotationPropertyOf>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+
